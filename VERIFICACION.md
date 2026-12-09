@@ -1,0 +1,87 @@
+# Verificación de enlaces
+
+Fecha: 2026-12-09 03:45 UTC
+Resultado: 0 correctos, 80 con error (comprobado sin iniciar sesión, leyendo la firma del archivo).
+
+| | Archivo | Estado | Content-Type | Tamaño (bytes) |
+| --- | --- | --- | --- | --- |
+| ❌ | MZ_NAV_ES_B01_C01_H01_9x16.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B01_C01_H01_4x5.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B01_C01_H01_9x16.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B01_C01_H01_4x5.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B01_C01_H02_9x16.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B01_C01_H02_4x5.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B01_C01_H02_9x16.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B01_C01_H02_4x5.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B01_C02_H01_9x16.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B01_C02_H01_4x5.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B01_C02_H01_9x16.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B01_C02_H01_4x5.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B01_C02_H02_9x16.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B01_C02_H02_4x5.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B01_C02_H02_9x16.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B01_C02_H02_4x5.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B01_C03_H01_9x16.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B01_C03_H01_4x5.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B01_C03_H01_9x16.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B01_C03_H01_4x5.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B01_C03_H02_9x16.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B01_C03_H02_4x5.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B01_C03_H02_9x16.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B01_C03_H02_4x5.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B01_C04_H01_9x16.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B01_C04_H01_4x5.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B01_C04_H01_9x16.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B01_C04_H01_4x5.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B01_C04_H02_9x16.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B01_C04_H02_4x5.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B01_C04_H02_9x16.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B01_C04_H02_4x5.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B01_C05_H01_9x16.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B01_C05_H01_4x5.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B01_C05_H01_9x16.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B01_C05_H01_4x5.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B01_C05_H02_9x16.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B01_C05_H02_4x5.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B01_C05_H02_9x16.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B01_C05_H02_4x5.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B02_C01_H01_9x16.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B02_C01_H01_4x5.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B02_C01_H01_9x16.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B02_C01_H01_4x5.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B02_C01_H02_9x16.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B02_C01_H02_4x5.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B02_C01_H02_9x16.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B02_C01_H02_4x5.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B02_C02_H01_9x16.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B02_C02_H01_4x5.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B02_C02_H01_9x16.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B02_C02_H01_4x5.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B02_C02_H02_9x16.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B02_C02_H02_4x5.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B02_C02_H02_9x16.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B02_C02_H02_4x5.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B02_C03_H01_9x16.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B02_C03_H01_4x5.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B02_C03_H01_9x16.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B02_C03_H01_4x5.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B02_C03_H02_9x16.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B02_C03_H02_4x5.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B02_C03_H02_9x16.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B02_C03_H02_4x5.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B02_C04_H01_9x16.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B02_C04_H01_4x5.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B02_C04_H01_9x16.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B02_C04_H01_4x5.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B02_C04_H02_9x16.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B02_C04_H02_4x5.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B02_C04_H02_9x16.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B02_C04_H02_4x5.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B02_C05_H01_9x16.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B02_C05_H01_4x5.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B02_C05_H01_9x16.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B02_C05_H01_4x5.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B02_C05_H02_9x16.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | MZ_NAV_ES_B02_C05_H02_4x5.mp4 | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B02_C05_H02_9x16.jpg | HTTP Error 404: Not Found |  |  |
+| ❌ | PORTADA_MZ_NAV_ES_B02_C05_H02_4x5.jpg | HTTP Error 404: Not Found |  |  |
