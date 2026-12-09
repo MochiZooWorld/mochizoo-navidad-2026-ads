@@ -1,0 +1,29 @@
+name: Verificar enlaces
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["MOCHIZOO_NAVIDAD_2026_ADS/hoja_maestra.json"]
+
+permissions:
+  contents: write
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+          sparse-checkout: |
+            MOCHIZOO_NAVIDAD_2026_ADS/hoja_maestra.json
+            herramientas
+      - name: Comprobar cada URL sin iniciar sesión
+        run: python3 herramientas/verificar_enlaces.py
+      - name: Guardar informe
+        run: |
+          git config user.name "verificador"
+          git config user.email "actions@users.noreply.github.com"
+          git add VERIFICACION.md
+          git diff --cached --quiet || (git commit -m "Informe de verificación de enlaces" && git push)
