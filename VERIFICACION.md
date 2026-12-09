@@ -1,7 +1,7 @@
 # Verificación de enlaces
 
-Fecha: 2026-12-09 12:22 UTC
-Resultado: 80 correctos, 0 con error (comprobado sin iniciar sesión, leyendo la firma del archivo).
+Fecha: 2026-12-09 13:33 UTC
+Resultado: 128 correctos, 0 con error (comprobado sin iniciar sesión, leyendo la firma del archivo).
 
 | | Archivo | Estado | Content-Type | Tamaño (bytes) |
 | --- | --- | --- | --- | --- |
@@ -85,3 +85,51 @@ Resultado: 80 correctos, 0 con error (comprobado sin iniciar sesión, leyendo la
 | ✅ | MZ_NAV_ES_B02_C05_H02_4x5.mp4 | 206 | application/octet-stream | 33696736 |
 | ✅ | PORTADA_MZ_NAV_ES_B02_C05_H02_9x16.jpg | 206 | image/jpeg | 224235 |
 | ✅ | PORTADA_MZ_NAV_ES_B02_C05_H02_4x5.jpg | 206 | image/jpeg | 184561 |
+| ✅ | MZ_NAV_ES_B03_C02_H01_9x16.mp4 | 206 | application/octet-stream | 64080957 |
+| ✅ | MZ_NAV_ES_B03_C02_H01_4x5.mp4 | 206 | application/octet-stream | 47755798 |
+| ✅ | PORTADA_MZ_NAV_ES_B03_C02_H01_9x16.jpg | 206 | image/jpeg | 373391 |
+| ✅ | PORTADA_MZ_NAV_ES_B03_C02_H01_4x5.jpg | 206 | image/jpeg | 286758 |
+| ✅ | MZ_NAV_ES_B03_C02_H02_9x16.mp4 | 206 | application/octet-stream | 64576969 |
+| ✅ | MZ_NAV_ES_B03_C02_H02_4x5.mp4 | 206 | application/octet-stream | 47870631 |
+| ✅ | PORTADA_MZ_NAV_ES_B03_C02_H02_9x16.jpg | 206 | image/jpeg | 388287 |
+| ✅ | PORTADA_MZ_NAV_ES_B03_C02_H02_4x5.jpg | 206 | image/jpeg | 300560 |
+| ✅ | MZ_NAV_ES_B03_C01_H01_9x16.mp4 | 206 | application/octet-stream | 66774874 |
+| ✅ | MZ_NAV_ES_B03_C01_H01_4x5.mp4 | 206 | application/octet-stream | 50826638 |
+| ✅ | PORTADA_MZ_NAV_ES_B03_C01_H01_9x16.jpg | 206 | image/jpeg | 622119 |
+| ✅ | PORTADA_MZ_NAV_ES_B03_C01_H01_4x5.jpg | 206 | image/jpeg | 449972 |
+| ✅ | MZ_NAV_ES_B03_C01_H02_9x16.mp4 | 206 | application/octet-stream | 65777888 |
+| ✅ | MZ_NAV_ES_B03_C01_H02_4x5.mp4 | 206 | application/octet-stream | 50286865 |
+| ✅ | PORTADA_MZ_NAV_ES_B03_C01_H02_9x16.jpg | 206 | image/jpeg | 352923 |
+| ✅ | PORTADA_MZ_NAV_ES_B03_C01_H02_4x5.jpg | 206 | image/jpeg | 278537 |
+| ✅ | MZ_NAV_ES_B03_C03_H01_9x16.mp4 | 206 | application/octet-stream | 53924024 |
+| ✅ | MZ_NAV_ES_B03_C03_H01_4x5.mp4 | 206 | application/octet-stream | 40754881 |
+| ✅ | PORTADA_MZ_NAV_ES_B03_C03_H01_9x16.jpg | 206 | image/jpeg | 309431 |
+| ✅ | PORTADA_MZ_NAV_ES_B03_C03_H01_4x5.jpg | 206 | image/jpeg | 234022 |
+| ✅ | MZ_NAV_ES_B03_C03_H02_9x16.mp4 | 206 | application/octet-stream | 50545991 |
+| ✅ | MZ_NAV_ES_B03_C03_H02_4x5.mp4 | 206 | application/octet-stream | 38573726 |
+| ✅ | PORTADA_MZ_NAV_ES_B03_C03_H02_9x16.jpg | 206 | image/jpeg | 363433 |
+| ✅ | PORTADA_MZ_NAV_ES_B03_C03_H02_4x5.jpg | 206 | image/jpeg | 315356 |
+| ✅ | MZ_NAV_ES_B03_C06_H01_9x16.mp4 | 206 | application/octet-stream | 53453493 |
+| ✅ | MZ_NAV_ES_B03_C06_H01_4x5.mp4 | 206 | application/octet-stream | 40130450 |
+| ✅ | PORTADA_MZ_NAV_ES_B03_C06_H01_9x16.jpg | 206 | image/jpeg | 595421 |
+| ✅ | PORTADA_MZ_NAV_ES_B03_C06_H01_4x5.jpg | 206 | image/jpeg | 444654 |
+| ✅ | MZ_NAV_ES_B03_C06_H02_9x16.mp4 | 206 | application/octet-stream | 48869121 |
+| ✅ | MZ_NAV_ES_B03_C06_H02_4x5.mp4 | 206 | application/octet-stream | 36967836 |
+| ✅ | PORTADA_MZ_NAV_ES_B03_C06_H02_9x16.jpg | 206 | image/jpeg | 258376 |
+| ✅ | PORTADA_MZ_NAV_ES_B03_C06_H02_4x5.jpg | 206 | image/jpeg | 222636 |
+| ✅ | MZ_NAV_ES_B03_C04_H01_9x16.mp4 | 206 | application/octet-stream | 28366039 |
+| ✅ | MZ_NAV_ES_B03_C04_H01_4x5.mp4 | 206 | application/octet-stream | 23808950 |
+| ✅ | PORTADA_MZ_NAV_ES_B03_C04_H01_9x16.jpg | 206 | image/jpeg | 412558 |
+| ✅ | PORTADA_MZ_NAV_ES_B03_C04_H01_4x5.jpg | 206 | image/jpeg | 369614 |
+| ✅ | MZ_NAV_ES_B03_C04_H02_9x16.mp4 | 206 | application/octet-stream | 28932373 |
+| ✅ | MZ_NAV_ES_B03_C04_H02_4x5.mp4 | 206 | application/octet-stream | 24805213 |
+| ✅ | PORTADA_MZ_NAV_ES_B03_C04_H02_9x16.jpg | 206 | image/jpeg | 493211 |
+| ✅ | PORTADA_MZ_NAV_ES_B03_C04_H02_4x5.jpg | 206 | image/jpeg | 457153 |
+| ✅ | MZ_NAV_ES_B03_C05_H01_9x16.mp4 | 206 | application/octet-stream | 18341804 |
+| ✅ | MZ_NAV_ES_B03_C05_H01_4x5.mp4 | 206 | application/octet-stream | 15113966 |
+| ✅ | PORTADA_MZ_NAV_ES_B03_C05_H01_9x16.jpg | 206 | image/jpeg | 281358 |
+| ✅ | PORTADA_MZ_NAV_ES_B03_C05_H01_4x5.jpg | 206 | image/jpeg | 243866 |
+| ✅ | MZ_NAV_ES_B03_C05_H02_9x16.mp4 | 206 | application/octet-stream | 17359943 |
+| ✅ | MZ_NAV_ES_B03_C05_H02_4x5.mp4 | 206 | application/octet-stream | 14366860 |
+| ✅ | PORTADA_MZ_NAV_ES_B03_C05_H02_9x16.jpg | 206 | image/jpeg | 256609 |
+| ✅ | PORTADA_MZ_NAV_ES_B03_C05_H02_4x5.jpg | 206 | image/jpeg | 237761 |
