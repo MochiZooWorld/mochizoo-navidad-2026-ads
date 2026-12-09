@@ -1,6 +1,6 @@
 # Verificación de enlaces
 
-Fecha: 2026-12-09 03:45 UTC
+Fecha: 2026-12-09 12:12 UTC
 Resultado: 0 correctos, 80 con error (comprobado sin iniciar sesión, leyendo la firma del archivo).
 
 | | Archivo | Estado | Content-Type | Tamaño (bytes) |
