@@ -1,87 +1,87 @@
 # Verificación de enlaces
 
-Fecha: 2026-12-09 12:12 UTC
-Resultado: 0 correctos, 80 con error (comprobado sin iniciar sesión, leyendo la firma del archivo).
+Fecha: 2026-12-09 12:22 UTC
+Resultado: 80 correctos, 0 con error (comprobado sin iniciar sesión, leyendo la firma del archivo).
 
 | | Archivo | Estado | Content-Type | Tamaño (bytes) |
 | --- | --- | --- | --- | --- |
-| ❌ | MZ_NAV_ES_B01_C01_H01_9x16.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B01_C01_H01_4x5.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B01_C01_H01_9x16.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B01_C01_H01_4x5.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B01_C01_H02_9x16.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B01_C01_H02_4x5.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B01_C01_H02_9x16.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B01_C01_H02_4x5.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B01_C02_H01_9x16.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B01_C02_H01_4x5.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B01_C02_H01_9x16.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B01_C02_H01_4x5.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B01_C02_H02_9x16.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B01_C02_H02_4x5.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B01_C02_H02_9x16.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B01_C02_H02_4x5.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B01_C03_H01_9x16.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B01_C03_H01_4x5.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B01_C03_H01_9x16.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B01_C03_H01_4x5.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B01_C03_H02_9x16.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B01_C03_H02_4x5.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B01_C03_H02_9x16.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B01_C03_H02_4x5.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B01_C04_H01_9x16.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B01_C04_H01_4x5.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B01_C04_H01_9x16.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B01_C04_H01_4x5.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B01_C04_H02_9x16.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B01_C04_H02_4x5.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B01_C04_H02_9x16.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B01_C04_H02_4x5.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B01_C05_H01_9x16.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B01_C05_H01_4x5.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B01_C05_H01_9x16.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B01_C05_H01_4x5.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B01_C05_H02_9x16.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B01_C05_H02_4x5.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B01_C05_H02_9x16.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B01_C05_H02_4x5.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B02_C01_H01_9x16.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B02_C01_H01_4x5.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B02_C01_H01_9x16.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B02_C01_H01_4x5.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B02_C01_H02_9x16.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B02_C01_H02_4x5.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B02_C01_H02_9x16.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B02_C01_H02_4x5.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B02_C02_H01_9x16.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B02_C02_H01_4x5.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B02_C02_H01_9x16.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B02_C02_H01_4x5.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B02_C02_H02_9x16.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B02_C02_H02_4x5.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B02_C02_H02_9x16.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B02_C02_H02_4x5.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B02_C03_H01_9x16.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B02_C03_H01_4x5.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B02_C03_H01_9x16.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B02_C03_H01_4x5.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B02_C03_H02_9x16.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B02_C03_H02_4x5.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B02_C03_H02_9x16.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B02_C03_H02_4x5.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B02_C04_H01_9x16.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B02_C04_H01_4x5.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B02_C04_H01_9x16.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B02_C04_H01_4x5.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B02_C04_H02_9x16.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B02_C04_H02_4x5.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B02_C04_H02_9x16.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B02_C04_H02_4x5.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B02_C05_H01_9x16.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B02_C05_H01_4x5.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B02_C05_H01_9x16.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B02_C05_H01_4x5.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B02_C05_H02_9x16.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | MZ_NAV_ES_B02_C05_H02_4x5.mp4 | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B02_C05_H02_9x16.jpg | HTTP Error 404: Not Found |  |  |
-| ❌ | PORTADA_MZ_NAV_ES_B02_C05_H02_4x5.jpg | HTTP Error 404: Not Found |  |  |
+| ✅ | MZ_NAV_ES_B01_C01_H01_9x16.mp4 | 206 | application/octet-stream | 54191366 |
+| ✅ | MZ_NAV_ES_B01_C01_H01_4x5.mp4 | 206 | application/octet-stream | 40815482 |
+| ✅ | PORTADA_MZ_NAV_ES_B01_C01_H01_9x16.jpg | 206 | image/jpeg | 328742 |
+| ✅ | PORTADA_MZ_NAV_ES_B01_C01_H01_4x5.jpg | 206 | image/jpeg | 264745 |
+| ✅ | MZ_NAV_ES_B01_C01_H02_9x16.mp4 | 206 | application/octet-stream | 55104358 |
+| ✅ | MZ_NAV_ES_B01_C01_H02_4x5.mp4 | 206 | application/octet-stream | 41620447 |
+| ✅ | PORTADA_MZ_NAV_ES_B01_C01_H02_9x16.jpg | 206 | image/jpeg | 334725 |
+| ✅ | PORTADA_MZ_NAV_ES_B01_C01_H02_4x5.jpg | 206 | image/jpeg | 272587 |
+| ✅ | MZ_NAV_ES_B01_C02_H01_9x16.mp4 | 206 | application/octet-stream | 61309857 |
+| ✅ | MZ_NAV_ES_B01_C02_H01_4x5.mp4 | 206 | application/octet-stream | 44945671 |
+| ✅ | PORTADA_MZ_NAV_ES_B01_C02_H01_9x16.jpg | 206 | image/jpeg | 436401 |
+| ✅ | PORTADA_MZ_NAV_ES_B01_C02_H01_4x5.jpg | 206 | image/jpeg | 341272 |
+| ✅ | MZ_NAV_ES_B01_C02_H02_9x16.mp4 | 206 | application/octet-stream | 62652228 |
+| ✅ | MZ_NAV_ES_B01_C02_H02_4x5.mp4 | 206 | application/octet-stream | 45910379 |
+| ✅ | PORTADA_MZ_NAV_ES_B01_C02_H02_9x16.jpg | 206 | image/jpeg | 435343 |
+| ✅ | PORTADA_MZ_NAV_ES_B01_C02_H02_4x5.jpg | 206 | image/jpeg | 339192 |
+| ✅ | MZ_NAV_ES_B01_C03_H01_9x16.mp4 | 206 | application/octet-stream | 59429470 |
+| ✅ | MZ_NAV_ES_B01_C03_H01_4x5.mp4 | 206 | application/octet-stream | 46196208 |
+| ✅ | PORTADA_MZ_NAV_ES_B01_C03_H01_9x16.jpg | 206 | image/jpeg | 383417 |
+| ✅ | PORTADA_MZ_NAV_ES_B01_C03_H01_4x5.jpg | 206 | image/jpeg | 299682 |
+| ✅ | MZ_NAV_ES_B01_C03_H02_9x16.mp4 | 206 | application/octet-stream | 60089245 |
+| ✅ | MZ_NAV_ES_B01_C03_H02_4x5.mp4 | 206 | application/octet-stream | 46578785 |
+| ✅ | PORTADA_MZ_NAV_ES_B01_C03_H02_9x16.jpg | 206 | image/jpeg | 378955 |
+| ✅ | PORTADA_MZ_NAV_ES_B01_C03_H02_4x5.jpg | 206 | image/jpeg | 295963 |
+| ✅ | MZ_NAV_ES_B01_C04_H01_9x16.mp4 | 206 | application/octet-stream | 54197911 |
+| ✅ | MZ_NAV_ES_B01_C04_H01_4x5.mp4 | 206 | application/octet-stream | 41433425 |
+| ✅ | PORTADA_MZ_NAV_ES_B01_C04_H01_9x16.jpg | 206 | image/jpeg | 360826 |
+| ✅ | PORTADA_MZ_NAV_ES_B01_C04_H01_4x5.jpg | 206 | image/jpeg | 283919 |
+| ✅ | MZ_NAV_ES_B01_C04_H02_9x16.mp4 | 206 | application/octet-stream | 53095722 |
+| ✅ | MZ_NAV_ES_B01_C04_H02_4x5.mp4 | 206 | application/octet-stream | 40290216 |
+| ✅ | PORTADA_MZ_NAV_ES_B01_C04_H02_9x16.jpg | 206 | image/jpeg | 344063 |
+| ✅ | PORTADA_MZ_NAV_ES_B01_C04_H02_4x5.jpg | 206 | image/jpeg | 268926 |
+| ✅ | MZ_NAV_ES_B01_C05_H01_9x16.mp4 | 206 | application/octet-stream | 72652812 |
+| ✅ | MZ_NAV_ES_B01_C05_H01_4x5.mp4 | 206 | application/octet-stream | 53340181 |
+| ✅ | PORTADA_MZ_NAV_ES_B01_C05_H01_9x16.jpg | 206 | image/jpeg | 337306 |
+| ✅ | PORTADA_MZ_NAV_ES_B01_C05_H01_4x5.jpg | 206 | image/jpeg | 266960 |
+| ✅ | MZ_NAV_ES_B01_C05_H02_9x16.mp4 | 206 | application/octet-stream | 74173511 |
+| ✅ | MZ_NAV_ES_B01_C05_H02_4x5.mp4 | 206 | application/octet-stream | 54319228 |
+| ✅ | PORTADA_MZ_NAV_ES_B01_C05_H02_9x16.jpg | 206 | image/jpeg | 334851 |
+| ✅ | PORTADA_MZ_NAV_ES_B01_C05_H02_4x5.jpg | 206 | image/jpeg | 265621 |
+| ✅ | MZ_NAV_ES_B02_C01_H01_9x16.mp4 | 206 | application/octet-stream | 52553914 |
+| ✅ | MZ_NAV_ES_B02_C01_H01_4x5.mp4 | 206 | application/octet-stream | 39242722 |
+| ✅ | PORTADA_MZ_NAV_ES_B02_C01_H01_9x16.jpg | 206 | image/jpeg | 401904 |
+| ✅ | PORTADA_MZ_NAV_ES_B02_C01_H01_4x5.jpg | 206 | image/jpeg | 275648 |
+| ✅ | MZ_NAV_ES_B02_C01_H02_9x16.mp4 | 206 | application/octet-stream | 53669283 |
+| ✅ | MZ_NAV_ES_B02_C01_H02_4x5.mp4 | 206 | application/octet-stream | 40359286 |
+| ✅ | PORTADA_MZ_NAV_ES_B02_C01_H02_9x16.jpg | 206 | image/jpeg | 404106 |
+| ✅ | PORTADA_MZ_NAV_ES_B02_C01_H02_4x5.jpg | 206 | image/jpeg | 279616 |
+| ✅ | MZ_NAV_ES_B02_C02_H01_9x16.mp4 | 206 | application/octet-stream | 66404138 |
+| ✅ | MZ_NAV_ES_B02_C02_H01_4x5.mp4 | 206 | application/octet-stream | 49194237 |
+| ✅ | PORTADA_MZ_NAV_ES_B02_C02_H01_9x16.jpg | 206 | image/jpeg | 454686 |
+| ✅ | PORTADA_MZ_NAV_ES_B02_C02_H01_4x5.jpg | 206 | image/jpeg | 315482 |
+| ✅ | MZ_NAV_ES_B02_C02_H02_9x16.mp4 | 206 | application/octet-stream | 69007868 |
+| ✅ | MZ_NAV_ES_B02_C02_H02_4x5.mp4 | 206 | application/octet-stream | 50988979 |
+| ✅ | PORTADA_MZ_NAV_ES_B02_C02_H02_9x16.jpg | 206 | image/jpeg | 449336 |
+| ✅ | PORTADA_MZ_NAV_ES_B02_C02_H02_4x5.jpg | 206 | image/jpeg | 310076 |
+| ✅ | MZ_NAV_ES_B02_C03_H01_9x16.mp4 | 206 | application/octet-stream | 49582681 |
+| ✅ | MZ_NAV_ES_B02_C03_H01_4x5.mp4 | 206 | application/octet-stream | 38072846 |
+| ✅ | PORTADA_MZ_NAV_ES_B02_C03_H01_9x16.jpg | 206 | image/jpeg | 426395 |
+| ✅ | PORTADA_MZ_NAV_ES_B02_C03_H01_4x5.jpg | 206 | image/jpeg | 328997 |
+| ✅ | MZ_NAV_ES_B02_C03_H02_9x16.mp4 | 206 | application/octet-stream | 49491656 |
+| ✅ | MZ_NAV_ES_B02_C03_H02_4x5.mp4 | 206 | application/octet-stream | 37815470 |
+| ✅ | PORTADA_MZ_NAV_ES_B02_C03_H02_9x16.jpg | 206 | image/jpeg | 435681 |
+| ✅ | PORTADA_MZ_NAV_ES_B02_C03_H02_4x5.jpg | 206 | image/jpeg | 337736 |
+| ✅ | MZ_NAV_ES_B02_C04_H01_9x16.mp4 | 206 | application/octet-stream | 43108766 |
+| ✅ | MZ_NAV_ES_B02_C04_H01_4x5.mp4 | 206 | application/octet-stream | 32563460 |
+| ✅ | PORTADA_MZ_NAV_ES_B02_C04_H01_9x16.jpg | 206 | image/jpeg | 325105 |
+| ✅ | PORTADA_MZ_NAV_ES_B02_C04_H01_4x5.jpg | 206 | image/jpeg | 262010 |
+| ✅ | MZ_NAV_ES_B02_C04_H02_9x16.mp4 | 206 | application/octet-stream | 44987957 |
+| ✅ | MZ_NAV_ES_B02_C04_H02_4x5.mp4 | 206 | application/octet-stream | 33966614 |
+| ✅ | PORTADA_MZ_NAV_ES_B02_C04_H02_9x16.jpg | 206 | image/jpeg | 344438 |
+| ✅ | PORTADA_MZ_NAV_ES_B02_C04_H02_4x5.jpg | 206 | image/jpeg | 280140 |
+| ✅ | MZ_NAV_ES_B02_C05_H01_9x16.mp4 | 206 | application/octet-stream | 44299094 |
+| ✅ | MZ_NAV_ES_B02_C05_H01_4x5.mp4 | 206 | application/octet-stream | 34274617 |
+| ✅ | PORTADA_MZ_NAV_ES_B02_C05_H01_9x16.jpg | 206 | image/jpeg | 356909 |
+| ✅ | PORTADA_MZ_NAV_ES_B02_C05_H01_4x5.jpg | 206 | image/jpeg | 290443 |
+| ✅ | MZ_NAV_ES_B02_C05_H02_9x16.mp4 | 206 | application/octet-stream | 44355973 |
+| ✅ | MZ_NAV_ES_B02_C05_H02_4x5.mp4 | 206 | application/octet-stream | 33696736 |
+| ✅ | PORTADA_MZ_NAV_ES_B02_C05_H02_9x16.jpg | 206 | image/jpeg | 224235 |
+| ✅ | PORTADA_MZ_NAV_ES_B02_C05_H02_4x5.jpg | 206 | image/jpeg | 184561 |
