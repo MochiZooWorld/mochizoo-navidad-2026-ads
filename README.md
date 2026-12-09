@@ -10,7 +10,8 @@ MOCHIZOO_NAVIDAD_2026_ADS/
 │   ├── 9x16/  4x5/  portadas/  metadatos.json
 ├── BLOQUE_02_REGALOS_PERSONALIZACION/
 │   ├── 9x16/  4x5/  portadas/  metadatos.json
-├── BLOQUE_03_CONFIANZA_NOVEDADES/   (pendiente)
+├── BLOQUE_03_CONFIANZA_NOVEDADES/
+│   ├── 9x16/  4x5/  portadas/  metadatos.json
 └── BLOQUE_04_ALEMANIA/              (pendiente)
 ```
 
